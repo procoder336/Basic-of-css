@@ -1,0 +1,101 @@
+/* @font-face {
+  font-family: rockstar;
+  src: url(./HALLOWEEN.ttf);
+} */
+/* 
+@font-face {
+  font-family: like;
+  src: url(NeueMachina-Regular_DQCmjH1st.ttf);
+} */
+
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,body{
+  height: 100%;
+  width: 100%;
+}
+
+
+
+/* h1{
+  color: red;
+}
+p{
+  color: blue;
+  background-color: tomato;
+} */
+
+/* h1{
+  color: green;
+  background-color: yellow;
+  font-size: 100px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: 300;
+} */
+
+/* h1{
+  color: goldenrod;
+  font-style: italic;
+} */
+
+/* p{
+  text-align: left;
+} */
+
+/* p{
+  text-align: center;
+  /* text-transform: lowercase; */
+  /* text-transform: uppercase; */
+  /* text-transform: capitalize;
+} */ 
+
+/* p{
+  text-align: right;
+} */
+
+
+/* h1{
+  color: purple;
+} */
+ /* #one{
+  color: purple;
+ }
+
+ #two{
+  color: orange;
+ } */
+
+ /* .you{
+  background-color: cadetblue;
+  font-family: rockstar;
+ } */
+
+ /* .fast{
+  background-color: coral;
+  font-family: like;
+ } */
+  /* p{background-color: gold;}
+  h1{
+    background-color: gold;
+  }
+  h3{
+    background-color: gold;
+  } */
+
+  /* .container{
+    background-color: mediumblue;
+    align-items: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  } */
+
+  .box{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(133, 125, 32);
+  }
